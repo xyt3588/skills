@@ -70,11 +70,14 @@
     },
     {
       "name": "shawn-personal-skills",
-      "description": "Shawn's personal cross-AI skills: English SC coaching and AI_Memory_Hub sync",
+      "description": "Shawn's personal cross-AI skills: payments product analysis, English SC coaching, fitness and skincare, travel and games, AI_Memory_Hub sync",
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/wpana",
         "./skills/english-sc-coach",
+        "./skills/skin",
+        "./skills/funs",
         "./skills/memory-hub-sync"
       ]
     }
